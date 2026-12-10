@@ -1,0 +1,71 @@
+name: Mirror PGL Singapore Major calendar
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pgl-major-calendar.yml']
+  schedule:
+    - cron: '12,42 8-17 10-14 12 *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pgl-major-calendar
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+      - name: Refresh the eight-match calendar
+        shell: bash
+        run: |
+          case "$(date -u +%F)" in
+            2026-12-1[0-4]) ;;
+            *) exit 0 ;;
+          esac
+          temp_dir="$(mktemp -d)"
+          curl --fail --silent --show-error --location --max-time 25 \
+            --retry 2 --dump-header "$temp_dir/headers" \
+            --output "$temp_dir/major.ics" \
+            'https://pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.site/pgl-singapore-major-2026.ics'
+          python3 - "$temp_dir" <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+
+          temporary = Path(sys.argv[1])
+          headers = (temporary / 'headers').read_text()
+          incoming = (temporary / 'major.ics').read_bytes()
+          target = Path('pgl-major-2026/major.ics')
+          unfolded = re.sub(rb'\r\n[ \t]', b'', incoming)
+          expected = {str(i).encode() for i in range(2400789, 2400797)}
+          if (not incoming.startswith(b'BEGIN:VCALENDAR\r\n')
+              or set(re.findall(rb'^UID:hltv-(\d+)@', unfolded, re.M)) != expected
+              or incoming.count(b'BEGIN:VEVENT\r\n') != 8
+              or incoming.count(b'DTEND:') != 8):
+              raise SystemExit('The source did not return all eight valid match windows.')
+
+          live_count = re.search(r'^x-calendar-matches-synced:\s*(\d+)', headers, re.I | re.M)
+          if not live_count or int(live_count[1]) < 8:
+              print('Keeping the last verified calendar while the live source is incomplete.')
+              raise SystemExit(0)
+
+          def meaningful(data):
+              return re.sub(rb'(?m)^DTSTAMP:[^\r\n]+\r?\n', b'', data)
+
+          if meaningful(incoming) != meaningful(target.read_bytes()):
+              target.write_bytes(incoming)
+          PY
+          if git diff --quiet -- pgl-major-2026/major.ics; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- pgl-major-2026/major.ics
+          git commit -m 'Refresh PGL Major calendar'
+          git pull --rebase origin main
+          git push origin HEAD:main

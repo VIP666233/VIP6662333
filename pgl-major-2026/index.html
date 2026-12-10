@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PGL 新加坡 Major 2026 · 苹果日历</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#111715;color:#edf4ee}
+body{margin:0;padding:clamp(1.2rem,7vw,5rem)}
+main{max-width:36rem;margin:0 auto}
+h1{font-size:clamp(1.85rem,6vw,3rem);line-height:1.14;margin-bottom:.6rem}
+p,li{line-height:1.55}p{color:#babfb9}
+.cta{display:inline-block;background:#bcf773;color:#17240e;padding:.8rem 1rem;border-radius:.5rem;font-weight:750;text-decoration:none}
+a{color:inherit}input{font:inherit;width:100%;box-sizing:border-box;padding:.55rem .65rem;border:1px solid #69766d;border-radius:.4rem}
+button{font:inherit;font-weight:650;margin:.6rem 0;padding:.5rem .65rem}
+details{margin-top:1.2rem}small{display:block;margin-top:1.2rem}
+</style>
+</head>
+<body>
+<main>
+<h1>PGL 新加坡 Major 2026</h1>
+<p>12 月 10–13 日 · 8 场淘汰赛 · 包含开赛时间、预计时长和 HLTV 对局信息</p>
+<p><a class="cta" href="webcal://raw.githubusercontent.com/VIP666233/VIP6662333/main/pgl-major-2026/major.ics">订阅 Apple 日历</a></p>
+<details><summary>没有跳转？手动添加</summary>
+<p>在 iPhone 的「日历」点「添加日历」→「添加订阅日历」，粘贴下面的地址。</p>
+<input id="address" aria-label="订阅地址" readonly value="https://raw.githubusercontent.com/VIP666233/VIP6662333/main/pgl-major-2026/major.ics">
+<button type="button" id="copy">复制地址</button>
+<span id="status" role="status"></span>
+</details>
+<small><a href="https://vip666233.github.io/VIP6662333/pgl-major-2026/major.ics" download>下载赛程文件</a></small>
+</main>
+<script>
+document.querySelector('#copy').addEventListener('click', async () => {
+  const input = document.querySelector('#address');
+  const status = document.querySelector('#status');
+  try {
+    await navigator.clipboard.writeText(input.value);
+    status.textContent = '已复制';
+  } catch {
+    input.focus();
+    input.select();
+    status.textContent = '请复制选中的地址';
+  }
+});
+</script>
+</body>
+</html>

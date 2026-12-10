@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//CS2 Fan Calendar//PGL Singapore Major 2026//ZH-CN
+NAME:PGL 新加坡 Major 2026 · 淘汰赛
+X-WR-CALNAME:PGL 新加坡 Major 2026 · 淘汰赛
+X-WR-TIMEZONE:Asia/Singapore
+BEGIN:VEVENT
+UID:hltv-2400789@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261210T090000Z
+DTEND:20261210T120000Z
+SUMMARY:CS2 Major · G2 vs Ninjas in Pyjamas (BO3)
+DESCRIPTION:四分之一决赛 · BO3 · 先赢 2 张图\n预计时长：
+ 约 3 小时，结束时间为估算\n未到预计开赛时间\nHLTV 比
+ 赛页：https://www.hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-
+ major-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/pg
+ l-major-singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-major-
+ singapore-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400790@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261210T120000Z
+DTEND:20261210T150000Z
+SUMMARY:CS2 Major · FUT vs Natus Vincere (BO3)
+DESCRIPTION:四分之一决赛 · BO3 · 先赢 2 张图\n预计时长：
+ 约 3 小时，结束时间为估算\n未到预计开赛时间\nHLTV 比
+ 赛页：https://www.hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-maj
+ or-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/pgl-m
+ ajor-singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-major-sin
+ gapore-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400791@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:CS2 Major · Vitality vs 1win (BO3)
+DESCRIPTION:四分之一决赛 · BO3 · 先赢 2 张图\n预计时长：
+ 约 3 小时，结束时间为估算\n未到预计开赛时间\nHLTV 比
+ 赛页：https://www.hltv.org/matches/2400791/vitality-vs-1win-pgl-major-s
+ ingapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/pgl-major
+ -singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400791/vitality-vs-1win-pgl-major-singapo
+ re-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400792@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261211T120000Z
+DTEND:20261211T150000Z
+SUMMARY:CS2 Major · FURIA vs Spirit (BO3)
+DESCRIPTION:四分之一决赛 · BO3 · 先赢 2 张图\n预计时长：
+ 约 3 小时，结束时间为估算\n未到预计开赛时间\nHLTV 比
+ 赛页：https://www.hltv.org/matches/2400792/furia-vs-spirit-pgl-major-si
+ ngapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/pgl-major-
+ singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400792/furia-vs-spirit-pgl-major-singapor
+ e-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400793@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T120000Z
+SUMMARY:CS2 Major · 半决赛 #1 (BO3)
+DESCRIPTION:半决赛 · BO3 · 先赢 2 张图\n预计时长：约 3 小
+ 时，结束时间为估算\n未到预计开赛时间\nHLTV 比赛页：ht
+ tps://www.hltv.org/matches/2400793/pgl-major-singapore-2026-semi-final-1-p
+ gl-major-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2
+ /pgl-major-singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400793/pgl-major-singapore-2026-semi-fina
+ l-1-pgl-major-singapore-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400794@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261212T120000Z
+DTEND:20261212T150000Z
+SUMMARY:CS2 Major · 半决赛 #2 (BO3)
+DESCRIPTION:半决赛 · BO3 · 先赢 2 张图\n预计时长：约 3 小
+ 时，结束时间为估算\n未到预计开赛时间\nHLTV 比赛页：ht
+ tps://www.hltv.org/matches/2400794/pgl-major-singapore-2026-semi-final-2-p
+ gl-major-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2
+ /pgl-major-singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400794/pgl-major-singapore-2026-semi-fina
+ l-2-pgl-major-singapore-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400795@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261213T063000Z
+DTEND:20261213T093000Z
+SUMMARY:CS2 Major · 季军赛 (BO3)
+DESCRIPTION:季军赛 · BO3 · 先赢 2 张图\n预计时长：约 3 小
+ 时，结束时间为估算\n未到预计开赛时间\nHLTV 比赛页：ht
+ tps://www.hltv.org/matches/2400795/pgl-major-singapore-2026-3rd-place-deci
+ der-match-pgl-major-singapore-2026\nPGL 官方赛程：https://www.pglespo
+ rts.com/cs2/pgl-major-singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400795/pgl-major-singapore-2026-3rd-place
+ -decider-match-pgl-major-singapore-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:hltv-2400796@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
+ te
+DTSTAMP:20261210T045000Z
+DTSTART:20261213T100000Z
+DTEND:20261213T140000Z
+SUMMARY:CS2 Major · 总决赛 (BO5)
+DESCRIPTION:总决赛 · BO5 · 先赢 3 张图\n预计时长：约 4 小
+ 时，结束时间为估算\n未到预计开赛时间\nHLTV 比赛页：ht
+ tps://www.hltv.org/matches/2400796/pgl-major-singapore-2026-grand-final-pg
+ l-major-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/
+ pgl-major-singapore-2026/
+LOCATION:Singapore Indoor Stadium
+URL:https://www.hltv.org/matches/2400796/pgl-major-singapore-2026-grand-fin
+ al-pgl-major-singapore-2026
+END:VEVENT
+END:VCALENDAR
