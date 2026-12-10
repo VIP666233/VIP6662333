@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: pgl-major-calendar
@@ -69,3 +70,19 @@ jobs:
           git commit -m 'Refresh PGL Major calendar'
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Publish changes to the HTTPS calendar
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          case "$(date -u +%F)" in
+            2026-12-1[0-4]) ;;
+            *) exit 0 ;;
+          esac
+          published="$(mktemp)"
+          if [ "$GITHUB_EVENT_NAME" != push ] && curl -fsSL --max-time 15 \
+            'https://vip666233.github.io/VIP6662333/pgl-major-2026/major.ics' \
+            -o "$published" && cmp -s "$published" pgl-major-2026/major.ics; then
+            exit 0
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
