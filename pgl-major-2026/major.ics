@@ -8,15 +8,15 @@ X-WR-TIMEZONE:Asia/Singapore
 BEGIN:VEVENT
 UID:hltv-2400789@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261210T090000Z
 DTEND:20261210T120000Z
-SUMMARY:CS2 Major · G2 vs Ninjas in Pyjamas (BO3)
+SUMMARY:[2-0] CS2 Major · G2 vs Ninjas in Pyjamas (BO3)
 DESCRIPTION:四分之一决赛 · BO3 · 先赢 2 张图\n预计时长：
- 约 3 小时，结束时间为估算\n未到预计开赛时间\nHLTV 比
- 赛页：https://www.hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-
- major-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/pg
- l-major-singapore-2026/
+ 约 3 小时，结束时间为估算\n已结束 · 总比分 2-0 · 获胜
+ 方 G2\nHLTV 比赛页：https://www.hltv.org/matches/2400789/g2-vs-ninjas
+ -in-pyjamas-pgl-major-singapore-2026\nPGL 官方赛程：https://www.pgles
+ ports.com/cs2/pgl-major-singapore-2026/
 LOCATION:Singapore Indoor Stadium
 URL:https://www.hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-major-
  singapore-2026
@@ -24,15 +24,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400790@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261210T120000Z
 DTEND:20261210T150000Z
-SUMMARY:CS2 Major · FUT vs Natus Vincere (BO3)
+SUMMARY:[0-2] CS2 Major · FUT vs Natus Vincere (BO3)
 DESCRIPTION:四分之一决赛 · BO3 · 先赢 2 张图\n预计时长：
- 约 3 小时，结束时间为估算\n未到预计开赛时间\nHLTV 比
- 赛页：https://www.hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-maj
- or-singapore-2026\nPGL 官方赛程：https://www.pglesports.com/cs2/pgl-m
- ajor-singapore-2026/
+ 约 3 小时，结束时间为估算\n已结束 · 总比分 0-2 · 获胜
+ 方 Natus Vincere\nHLTV 比赛页：https://www.hltv.org/matches/2400790/f
+ ut-vs-natus-vincere-pgl-major-singapore-2026\nPGL 官方赛程：https://w
+ ww.pglesports.com/cs2/pgl-major-singapore-2026/
 LOCATION:Singapore Indoor Stadium
 URL:https://www.hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-major-sin
  gapore-2026
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400791@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261211T090000Z
 DTEND:20261211T120000Z
 SUMMARY:CS2 Major · Vitality vs 1win (BO3)
@@ -56,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400792@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261211T120000Z
 DTEND:20261211T150000Z
 SUMMARY:CS2 Major · FURIA vs Spirit (BO3)
@@ -72,10 +72,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400793@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261212T090000Z
 DTEND:20261212T120000Z
-SUMMARY:CS2 Major · 半决赛 #1 (BO3)
+SUMMARY:CS2 Major · G2 vs Natus Vincere (BO3)
 DESCRIPTION:半决赛 · BO3 · 先赢 2 张图\n预计时长：约 3 小
  时，结束时间为估算\n未到预计开赛时间\nHLTV 比赛页：ht
  tps://www.hltv.org/matches/2400793/pgl-major-singapore-2026-semi-final-1-p
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400794@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261212T120000Z
 DTEND:20261212T150000Z
 SUMMARY:CS2 Major · 半决赛 #2 (BO3)
@@ -104,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400795@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261213T063000Z
 DTEND:20261213T093000Z
 SUMMARY:CS2 Major · 季军赛 (BO3)
@@ -120,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hltv-2400796@pgl-singapore-major-2026-calendar.sproutinghoop.chatgpt.si
  te
-DTSTAMP:20261210T045000Z
+DTSTAMP:20261211T012500Z
 DTSTART:20261213T100000Z
 DTEND:20261213T140000Z
 SUMMARY:CS2 Major · 总决赛 (BO5)
